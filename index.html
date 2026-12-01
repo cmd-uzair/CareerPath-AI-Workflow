@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CareerPath AI project development workflow and checklist.">
+  <title>CareerPath AI | Project Workflow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">
+      <span class="brand-mark">C</span>
+      <span>CareerPath <strong>AI</strong></span>
+    </a>
+    <span class="top-label">PROJECT BLUEPRINT</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> DEVELOPMENT ROADMAP</span>
+        <h1>Build your next<br><span>career-defining project.</span></h1>
+        <p>A practical, step-by-step plan for building CareerPath AI — from the first UI screen to a deployed, GitHub-ready application.</p>
+        <a class="primary-button" href="#workflow">Explore workflow <span>↓</span></a>
+      </div>
+      <div class="hero-card">
+        <div class="mini-card-top">
+          <span>PROJECT OVERVIEW</span>
+          <span class="status"><i></i> Planning</span>
+        </div>
+        <div class="hero-card-title">CareerPath AI</div>
+        <p>Smart Career &amp; Skill Gap Analyzer</p>
+        <div class="mini-stats">
+          <div><strong>09</strong><span>Phases</span></div>
+          <div><strong>06</strong><span>Core screens</span></div>
+          <div><strong>01</strong><span>Goal</span></div>
+        </div>
+        <div class="progress-heading"><span>Overall progress</span><strong id="progressText">0%</strong></div>
+        <div class="progress-track"><div id="progressBar"></div></div>
+      </div>
+    </section>
+
+    <section class="overview-grid">
+      <article class="info-card">
+        <span class="info-icon blue">◎</span>
+        <h3>The problem</h3>
+        <p>Students often don't know which skills their target career requires or what they should learn next.</p>
+      </article>
+      <article class="info-card">
+        <span class="info-icon purple">✦</span>
+        <h3>The solution</h3>
+        <p>Assess current skills, compare them with career requirements and create a personalized learning roadmap.</p>
+      </article>
+      <article class="info-card">
+        <span class="info-icon green">⌘</span>
+        <h3>Target users</h3>
+        <p>College students, graduates and early-career learners planning their next step.</p>
+      </article>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">THE BUILD PLAN</span>
+          <h2>Development workflow</h2>
+          <p>Complete each phase in order. Tick off tasks as you finish them.</p>
+        </div>
+        <div class="progress-pill"><span id="taskCount">0 / 27 tasks</span></div>
+      </div>
+      <div id="phaseList" class="phase-list"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">PRODUCT EXPERIENCE</span>
+          <h2>Planned screen flow</h2>
+          <p>The journey a student will follow inside the application.</p>
+        </div>
+      </div>
+      <div class="screen-flow">
+        <div class="screen-step"><span>01</span><strong>Landing page</strong><small>Discover the product</small></div>
+        <b>→</b>
+        <div class="screen-step"><span>02</span><strong>Sign up / Login</strong><small>Create an account</small></div>
+        <b>→</b>
+        <div class="screen-step"><span>03</span><strong>Dashboard</strong><small>View career progress</small></div>
+        <b>→</b>
+        <div class="screen-step"><span>04</span><strong>Career choice</strong><small>Choose a target role</small></div>
+        <b>→</b>
+        <div class="screen-step"><span>05</span><strong>Assessment</strong><small>Rate your skills</small></div>
+        <b>→</b>
+        <div class="screen-step"><span>06</span><strong>Skill gap</strong><small>Understand gaps</small></div>
+        <b>→</b>
+        <div class="screen-step"><span>07</span><strong>Roadmap</strong><small>Follow learning steps</small></div>
+      </div>
+    </section>
+
+    <section class="section stack-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">TOOLS &amp; TECHNOLOGY</span>
+          <h2>Recommended tech stack</h2>
+          <p>Use a simple, maintainable stack and add complexity only when needed.</p>
+        </div>
+      </div>
+      <div class="stack-grid">
+        <div class="stack-card"><span class="stack-symbol react">R</span><div><strong>React + Vite</strong><small>Frontend interface</small></div></div>
+        <div class="stack-card"><span class="stack-symbol js">JS</span><div><strong>JavaScript + CSS</strong><small>Interactions and styling</small></div></div>
+        <div class="stack-card"><span class="stack-symbol python">Py</span><div><strong>Python + Flask</strong><small>Backend and REST APIs</small></div></div>
+        <div class="stack-card"><span class="stack-symbol db">DB</span><div><strong>SQLite + SQLAlchemy</strong><small>Application data</small></div></div>
+        <div class="stack-card"><span class="stack-symbol chart">▥</span><div><strong>Chart.js</strong><small>Skill and progress charts</small></div></div>
+        <div class="stack-card"><span class="stack-symbol git">⌘</span><div><strong>Git + GitHub</strong><small>Version control and portfolio</small></div></div>
+      </div>
+    </section>
+
+    <section class="final-note">
+      <div class="note-icon">✦</div>
+      <div><strong>Build principle</strong><p>Make the core student journey work before adding AI features or visual extras. A reliable, complete product is more valuable than a flashy unfinished demo.</p></div>
+    </section>
+  </main>
+
+  <footer><span>CareerPath AI · Project Blueprint</span><span>Plan carefully. Build consistently.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
